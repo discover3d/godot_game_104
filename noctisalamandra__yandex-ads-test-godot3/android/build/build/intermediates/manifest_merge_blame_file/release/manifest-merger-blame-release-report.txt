@@ -1,0 +1,306 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.noctisalamandra.yadexadstest"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="1.0" > <!-- glEsVersion is modified by the exporter, changing this value here has no effect. -->
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="33" />
+10
+11    <supports-screens
+11-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:12:5-16:40
+12        android:largeScreens="true"
+12-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:15:9-36
+13        android:normalScreens="true"
+13-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:14:9-37
+14        android:smallScreens="true"
+14-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:13:9-36
+15        android:xlargeScreens="true" />
+15-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:16:9-37
+16
+17    <uses-feature
+17-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:5-78
+18        android:glEsVersion="0x00030000"
+18-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:19-51
+19        android:required="true" />
+19-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:52-75
+20
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:11:5-79
+21-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:11:22-76
+22    <uses-permission android:name="android.permission.INTERNET" />
+22-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:12:5-67
+22-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:12:22-64
+23    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+23-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:13:5-79
+23-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:13:22-76
+24    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+24-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:14:5-76
+24-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:14:22-73
+25    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+25-->[com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:9:5-110
+25-->[com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:9:22-107
+26
+27    <application
+27-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:5-94:19
+28        android:allowBackup="false"
+28-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:68-95
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:24:18-86
+30        android:extractNativeLibs="false"
+31        android:hasFragileUserData="false"
+31-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:118-152
+32        android:icon="@mipmap/icon"
+32-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:238-265
+33        android:isGame="true"
+33-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:96-117
+34        android:label="@string/godot_project_name_string"
+34-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:18-67
+35        android:requestLegacyExternalStorage="false" >
+35-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:153-197
+36        <activity
+36-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:65:9-88:20
+37            android:name="com.godot.game.GodotApp"
+37-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:66:13-37
+38            android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode"
+38-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:73:13-141
+39            android:excludeFromRecents="false"
+39-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:70:13-47
+40            android:exported="true"
+40-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:71:13-36
+41            android:label="@string/godot_project_name_string"
+41-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:67:13-62
+42            android:launchMode="singleTask"
+42-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:69:13-44
+43            android:resizeableActivity="true"
+43-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:74:13-47
+44            android:screenOrientation="landscape"
+44-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:72:13-50
+45            android:theme="@style/GodotAppSplashTheme" >
+45-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:68:13-55
+46            <intent-filter>
+46-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:80:13-87:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:81:17-69
+47-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:81:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:82:17-77
+49-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:82:27-74
+50
+51                <!--
+52                Enable access to OpenXR on Oculus mobile devices, no-op on other Android
+53                platforms.
+54                -->
+55                <category android:name="com.oculus.intent.category.VR" />
+55-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:86:17-74
+55-->/home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:86:27-71
+56            </intent-filter>
+57        </activity>
+58        <!-- Records the version of the Godot editor used for building -->
+59        <meta-data
+60            android:name="org.godotengine.editor.version"
+61            android:value="3.5.3.stable" />
+62        <meta-data
+62-->[GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:8:9-10:92
+63            android:name="org.godotengine.plugin.v1.GodotAndroidYandexAds"
+63-->[GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:9:13-75
+64            android:value="com.darkmoonight.godotandroidyandexads.GodotAndroidYandexAds" /> <!-- Records the version of the Godot library -->
+64-->[GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:10:13-89
+65        <meta-data
+65-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:14:9-16:44
+66            android:name="org.godotengine.library.version"
+66-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:15:13-59
+67            android:value="3.5.3.stable" />
+67-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:16:13-41
+68
+69        <service android:name="org.godotengine.godot.GodotDownloaderService" />
+69-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:18:9-80
+69-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:18:18-77
+70
+71        <activity
+71-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:20:9-24:75
+72            android:name="org.godotengine.godot.utils.ProcessPhoenix"
+72-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:21:13-70
+73            android:exported="false"
+73-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:22:13-37
+74            android:process=":phoenix"
+74-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:23:13-39
+75            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+75-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:24:13-72
+76
+77        <provider
+77-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:26:9-34:20
+78            android:name="androidx.core.content.FileProvider"
+78-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:27:13-62
+79            android:authorities="com.noctisalamandra.yadexadstest.fileprovider"
+79-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:28:13-64
+80            android:exported="false"
+80-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:29:13-37
+81            android:grantUriPermissions="true" >
+81-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:30:13-47
+82            <meta-data
+82-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:31:13-33:64
+83                android:name="android.support.FILE_PROVIDER_PATHS"
+83-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:32:17-67
+84                android:resource="@xml/godot_provider_paths" />
+84-->[godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:33:17-61
+85        </provider> <!-- AppMetrica Analytics: common service -->
+86        <service
+86-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:17:9-29:19
+87            android:name="io.appmetrica.analytics.internal.AppMetricaService"
+87-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:18:13-78
+88            android:enabled="true"
+88-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:19:13-35
+89            android:exported="false"
+89-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:20:13-37
+90            android:process=":AppMetrica" >
+90-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:21:13-42
+91            <intent-filter>
+91-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:22:13-28:29
+92                <category android:name="android.intent.category.DEFAULT" />
+92-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:17-76
+92-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:27-73
+93
+94                <action android:name="io.appmetrica.analytics.IAppMetricaService" />
+94-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:25:17-85
+94-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:25:25-82
+95
+96                <data android:scheme="appmetrica" />
+96-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:17-53
+96-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:23-50
+97            </intent-filter>
+98        </service> <!-- To track preinstallations -->
+99        <provider
+99-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:32:9-38:54
+100            android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider"
+100-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:33:13-87
+101            android:authorities="com.noctisalamandra.yadexadstest.appmetrica.preloadinfo.retail"
+101-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:34:13-81
+102            android:enabled="true"
+102-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:35:13-35
+103            android:exported="true"
+103-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:36:13-36
+104            android:process=":AppMetrica" />
+104-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:37:13-42
+105
+106        <activity
+106-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:17:9-20:73
+107            android:name="com.yandex.mobile.ads.common.AdActivity"
+107-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:18:13-67
+108            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+108-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:19:13-122
+109            android:theme="@style/MonetizationAdsInternal.AdActivity" />
+109-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:20:13-70
+110
+111        <provider
+111-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:22:9-25:40
+112            android:name="com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider"
+112-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:23:13-94
+113            android:authorities="com.noctisalamandra.yadexadstest.MobileAdsInitializeProvider"
+113-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:24:13-79
+114            android:exported="false" /> <!-- Yandex Mobile Metrica Analytics: common service -->
+114-->[com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:25:13-37
+115        <service
+115-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:28:9-44:19
+116            android:name="com.yandex.metrica.MetricaService"
+116-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:29:13-61
+117            android:enabled="true"
+117-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:30:13-35
+118            android:exported="false"
+118-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:31:13-37
+119            android:process=":Metrica" >
+119-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:32:13-39
+120            <intent-filter>
+120-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:33:13-39:29
+121                <category android:name="android.intent.category.DEFAULT" />
+121-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:17-76
+121-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:27-73
+122
+123                <action android:name="com.yandex.metrica.IMetricaService" />
+123-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:36:17-77
+123-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:36:25-74
+124
+125                <data android:scheme="metrica" />
+125-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:17-53
+125-->[io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:23-50
+126            </intent-filter>
+127
+128            <meta-data
+128-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:41:13-43:39
+129                android:name="metrica:api:level"
+129-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:42:17-49
+130                android:value="105" />
+130-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:43:17-36
+131        </service>
+132        <service
+132-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:45:9-59:19
+133            android:name="com.yandex.metrica.ConfigurationService"
+133-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:46:13-67
+134            android:enabled="true"
+134-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:47:13-35
+135            android:exported="false"
+135-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:48:13-37
+136            android:process=":Metrica" >
+136-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:49:13-39
+137            <meta-data
+137-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:50:13-52:37
+138                android:name="metrica:configuration:api:level"
+138-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:51:17-63
+139                android:value="3" />
+139-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:52:17-34
+140
+141            <intent-filter>
+141-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:54:13-58:29
+142
+143                <!-- <action android:name="com.yandex.metrica.configuration.ACTION_START"/> -->
+144                <action android:name="com.yandex.metrica.configuration.ACTION_INIT" />
+144-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:57:17-87
+144-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:57:25-84
+145            </intent-filter>
+146        </service>
+147        <service
+147-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:60:9-66:19
+148            android:name="com.yandex.metrica.ConfigurationJobService"
+148-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:61:13-70
+149            android:enabled="true"
+149-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:62:13-35
+150            android:exported="false"
+150-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:63:13-37
+151            android:permission="android.permission.BIND_JOB_SERVICE"
+151-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:64:13-69
+152            android:process=":Metrica" >
+152-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:65:13-39
+153        </service> <!-- To track preinstallations -->
+154        <provider
+154-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:69:9-75:54
+155            android:name="com.yandex.metrica.PreloadInfoContentProvider"
+155-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:70:13-73
+156            android:authorities="com.noctisalamandra.yadexadstest.appmetrica.preloadinfo.retail"
+156-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:71:13-81
+157            android:enabled="true"
+157-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:72:13-35
+158            android:exported="true"
+158-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:73:13-36
+159            android:process=":Metrica" />
+159-->[com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:74:13-39
+160
+161        <activity
+161-->[com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+162            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+162-->[com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+163            android:exported="false"
+163-->[com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+164            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+164-->[com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+165
+166        <meta-data
+166-->[com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+167            android:name="com.google.android.gms.version"
+167-->[com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+168            android:value="@integer/google_play_services_version" />
+168-->[com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+169    </application>
+170
+171</manifest>

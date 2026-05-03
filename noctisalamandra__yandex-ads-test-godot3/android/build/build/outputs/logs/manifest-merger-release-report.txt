@@ -1,0 +1,635 @@
+-- Merging decision tree log ---
+meta-data#org.godotengine.editor.version
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:33:9-35:53
+	android:value
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+manifest
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:1-96:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:1-96:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:1-96:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:1-96:12
+MERGED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:1-96:12
+MERGED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:2:1-13:12
+MERGED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:2:1-37:12
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:2:1-41:12
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:2:1-28:12
+MERGED from [com.yandex.div:div:28.1.0] /home/yoshi/.gradle/caches/transforms-3/955d6407b1146949faf5d1cf7b1aea68/transformed/jetified-div-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:beacon:28.1.0] /home/yoshi/.gradle/caches/transforms-3/05bf48c9f48413c3cc5a6a063bffef9c/transformed/jetified-beacon-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:div-data:28.1.0] /home/yoshi/.gradle/caches/transforms-3/478a5d38a6256b5871973a87236ef32e/transformed/jetified-div-data-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:div-histogram:28.1.0] /home/yoshi/.gradle/caches/transforms-3/0a3b560260a8d8dd8471b622d9489f08/transformed/jetified-div-histogram-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:div-json:28.1.0] /home/yoshi/.gradle/caches/transforms-3/a2636e411b2c86367f8416803fbebbde/transformed/jetified-div-json-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:div-states:28.1.0] /home/yoshi/.gradle/caches/transforms-3/355defd0f7ff44793e855232014a4f77/transformed/jetified-div-states-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:div-core:28.1.0] /home/yoshi/.gradle/caches/transforms-3/acb148d346996ffce344a9fc24f4ef38/transformed/jetified-div-core-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:utils:28.1.0] /home/yoshi/.gradle/caches/transforms-3/8637aec49d41a1dfb1b6549b11ad73a8/transformed/jetified-utils-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:assertion:28.1.0] /home/yoshi/.gradle/caches/transforms-3/b85f719bd32be27017726f16dc7be960/transformed/jetified-assertion-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.div:logging:28.1.0] /home/yoshi/.gradle/caches/transforms-3/9275dd40e4fa0671591d2edc15754a94/transformed/jetified-logging-28.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:9:1-78:12
+MERGED from [io.appmetrica.analytics:analytics-identifiers:6.0.0] /home/yoshi/.gradle/caches/transforms-3/c6730ad0846a641bedb60e0b722b9ffa/transformed/jetified-analytics-identifiers-6.0.0/AndroidManifest.xml:2:1-12:12
+MERGED from [io.appmetrica.analytics:analytics-location:6.0.0] /home/yoshi/.gradle/caches/transforms-3/b9691984ebb8f02108b4e80ba3a1421b/transformed/jetified-analytics-location-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-remote-permissions:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2a981d691931c5aa8403c0091b27d23c/transformed/jetified-analytics-remote-permissions-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-appsetid:6.0.0] /home/yoshi/.gradle/caches/transforms-3/a273faf6fd5c2ddd40daabc1639ec9a8/transformed/jetified-analytics-appsetid-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-billing-v3:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2e06d2a60afcdb054b7290fd6b1d06a3/transformed/jetified-analytics-billing-v3-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-billing-v4:6.0.0] /home/yoshi/.gradle/caches/transforms-3/fa350ef74c9a82e31b6fadc77ca28693/transformed/jetified-analytics-billing-v4-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-billing-interface:6.0.0] /home/yoshi/.gradle/caches/transforms-3/5ab1bfdf524f941489e8666ec6c8deb8/transformed/jetified-analytics-billing-interface-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-modules-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/749daa2220bec986aff0dea78c871760/transformed/jetified-analytics-modules-api-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-ndkcrashes-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d097c9728f848876df3bb4269d460bf0/transformed/jetified-analytics-ndkcrashes-api-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-network-tasks:6.0.0] /home/yoshi/.gradle/caches/transforms-3/94f10797e41997f39efd1e1ccdbccdb4/transformed/jetified-analytics-network-tasks-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-network:6.0.0] /home/yoshi/.gradle/caches/transforms-3/9ccd36b84042ac92dd7629afc5c9efab/transformed/jetified-analytics-network-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-core-utils:6.0.0] /home/yoshi/.gradle/caches/transforms-3/8651c1c8805750d20ef8341586b3e36f/transformed/jetified-analytics-core-utils-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-location-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d310b8f3f2f35b12a94dc11d4cd07fc3/transformed/jetified-analytics-location-api-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-core-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/11dd4d204e0b707f9baf8f09252dd8f3/transformed/jetified-analytics-core-api-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.appmetrica.analytics:analytics-proto:6.0.0] /home/yoshi/.gradle/caches/transforms-3/3f307bbe94616d8be14810661ba0cf3f/transformed/jetified-analytics-proto-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.core:core-ktx:1.7.0] /home/yoshi/.gradle/caches/transforms-3/51ee3f47c4c8558fbf5123cee732f5a0/transformed/jetified-core-ktx-1.7.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.yandex.android:mobmetricalib-identifiers:5.0.0] /home/yoshi/.gradle/caches/transforms-3/5f79699e0dc059582ad5b375895de26b/transformed/jetified-mobmetricalib-identifiers-5.0.0/AndroidManifest.xml:9:1-18:12
+MERGED from [io.appmetrica.analytics:analytics-gpllibrary:6.0.0] /home/yoshi/.gradle/caches/transforms-3/056305ee03a6e4011544073f19174814/transformed/jetified-analytics-gpllibrary-6.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/yoshi/.gradle/caches/transforms-3/66ed1c5daa407a8679e835e5d58c9c0d/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/yoshi/.gradle/caches/transforms-3/8930697028e7c6c79c77ea250809b85e/transformed/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-appset:16.0.2] /home/yoshi/.gradle/caches/transforms-3/a37134f39ce60dd7ada3696a1c6439bd/transformed/jetified-play-services-appset-16.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/yoshi/.gradle/caches/transforms-3/e06584ff244651b22026b4a31fb79395/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] /home/yoshi/.gradle/caches/transforms-3/189e80978ed2f28e12fcb892018fb934/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.2.4] /home/yoshi/.gradle/caches/transforms-3/cfd0da5a4fab6a55def73d52f8447589/transformed/jetified-activity-1.2.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/yoshi/.gradle/caches/transforms-3/60b70a67da3a50a8c8aaa4abfd2f41b4/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/yoshi/.gradle/caches/transforms-3/eae47bfcf3b81fbbbfca8369bad2abdd/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.0] /home/yoshi/.gradle/caches/transforms-3/088013ec9830e067ca601e8ac2aa9a15/transformed/recyclerview-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/yoshi/.gradle/caches/transforms-3/e439fb5e9040ce0dfb8ae8b164b76547/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/yoshi/.gradle/caches/transforms-3/028886d459c2d5fdc9d077d85ede832b/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /home/yoshi/.gradle/caches/transforms-3/04ff994ba852d9928948d6205e512f5d/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/yoshi/.gradle/caches/transforms-3/2693daff2757643b09a80cc4ee1576f0/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/yoshi/.gradle/caches/transforms-3/1d593c6c90d1fc1d5ed94fab3f149f0a/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/yoshi/.gradle/caches/transforms-3/26dbac6b12d5241661dd20dabb1933e8/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/yoshi/.gradle/caches/transforms-3/f1d6efc6dbc8e83709150048f6e70445/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] /home/yoshi/.gradle/caches/transforms-3/a3b05d44a99564fd5866ee60d019a0f1/transformed/jetified-lifecycle-viewmodel-savedstate-2.3.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] /home/yoshi/.gradle/caches/transforms-3/3102a421f9f9c72d52e08f6fe09310fd/transformed/lifecycle-viewmodel-2.3.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.1.0] /home/yoshi/.gradle/caches/transforms-3/94b972ed44b18279006052b701b4135c/transformed/jetified-savedstate-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/yoshi/.gradle/caches/transforms-3/0ce7ec994a520619fa7bc00a51a36777/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/yoshi/.gradle/caches/transforms-3/921e04c4226ef00fb1c75f66d7674afa/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /home/yoshi/.gradle/caches/transforms-3/d035533dcf09a0e1e502761b67591ee4/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] /home/yoshi/.gradle/caches/transforms-3/2b996d28c48d5c1eb8d894bdf0acc1d7/transformed/lifecycle-livedata-core-2.3.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/yoshi/.gradle/caches/transforms-3/64013006b098a13d4a16ea3f501af751/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/yoshi/.gradle/caches/transforms-3/ad8f0a1c8bb9c45aea89d440d3879c61/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/yoshi/.gradle/caches/transforms-3/6fdc341013c85fc602c48b735dd4ca6a/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/yoshi/.gradle/caches/transforms-3/c2e7a6f7c18e58aee699d724727cbaf5/transformed/jetified-annotation-experimental-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:2:1-13:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:2:1-30:12
+	package
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:4:5-29
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:4:5-29
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+	android:versionName
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:6:5-30
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:6:5-30
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:3:5-51
+	xmlns:android
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:5:5-28
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:5:5-28
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+	android:installLocation
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:7:5-35
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:7:5-35
+supports-screens
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:12:5-16:40
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:12:5-16:40
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:5:9-29
+	android:largeScreens
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:15:9-36
+	android:smallScreens
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:13:9-36
+	android:normalScreens
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:14:9-37
+	android:xlargeScreens
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:16:9-37
+uses-feature#0x00020000
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:19:5-21:35
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:19:5-21:35
+	android:glEsVersion
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:20:9-41
+	android:required
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:21:9-32
+application
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:5-94:19
+MERGED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:5-94:19
+MERGED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:5-94:19
+MERGED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:7:5-11:19
+MERGED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:7:5-11:19
+MERGED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:11:5-35:19
+MERGED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:11:5-35:19
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:14:5-39:19
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:14:5-39:19
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:16:5-26:19
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:16:5-26:19
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:25:5-76:19
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:25:5-76:19
+MERGED from [com.google.android.gms:play-services-appset:16.0.2] /home/yoshi/.gradle/caches/transforms-3/a37134f39ce60dd7ada3696a1c6439bd/transformed/jetified-play-services-appset-16.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.2] /home/yoshi/.gradle/caches/transforms-3/a37134f39ce60dd7ada3696a1c6439bd/transformed/jetified-play-services-appset-16.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/yoshi/.gradle/caches/transforms-3/e06584ff244651b22026b4a31fb79395/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/yoshi/.gradle/caches/transforms-3/e06584ff244651b22026b4a31fb79395/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/yoshi/.gradle/caches/transforms-3/f1d6efc6dbc8e83709150048f6e70445/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/yoshi/.gradle/caches/transforms-3/f1d6efc6dbc8e83709150048f6e70445/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:11:5-20
+MERGED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:11:5-20
+	android:requestLegacyExternalStorage
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:153-197
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:153-197
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:24:18-86
+	android:label
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:18-67
+	tools:ignore
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:198-237
+	android:icon
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:238-265
+	android:allowBackup
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:68-95
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:68-95
+	tools:replace
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:18:9-123
+	android:isGame
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:96-117
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:96-117
+	android:hasFragileUserData
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:118-152
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:30:118-152
+meta-data#xr_mode_metadata_name
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:41:9-43:54
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:41:9-43:54
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:22:20-39
+	android:value
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:43:13-51
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:42:13-49
+meta-data#xr_hand_tracking_metadata_name
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:48:9-50:62
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:48:9-50:62
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:24:20-39
+	android:value
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:50:13-60
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:49:13-58
+meta-data#xr_hand_tracking_version_name
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:55:9-57:61
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:55:9-57:61
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:23:20-39
+	android:value
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:57:13-59
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:56:13-57
+meta-data#com.oculus.supportedDevices
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:61:9-63:35
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:61:9-63:35
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:25:20-39
+	android:value
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:63:13-32
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:62:13-55
+activity#com.godot.game.GodotApp
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:65:9-88:20
+MERGED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:65:9-88:20
+MERGED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:65:9-88:20
+	android:screenOrientation
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:72:13-50
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:72:13-50
+	android:label
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:67:13-62
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:67:13-62
+	android:excludeFromRecents
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:70:13-47
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:70:13-47
+	android:launchMode
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:69:13-44
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:69:13-44
+	android:exported
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:71:13-36
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:71:13-36
+	android:resizeableActivity
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:74:13-47
+		REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:74:13-47
+	tools:ignore
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:75:13-43
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:75:13-43
+	android:configChanges
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:73:13-141
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:73:13-141
+	android:theme
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:68:13-55
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:68:13-55
+	tools:replace
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:26:58-153
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:66:13-37
+meta-data#com.oculus.vr.focusaware
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:78:13-87
+REJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:78:13-87
+	tools:node
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:27:24-43
+	android:value
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:78:64-84
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:78:24-63
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:com.oculus.intent.category.VR
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:80:13-87:29
+action#android.intent.action.MAIN
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:81:17-69
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:81:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:82:17-77
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:82:27-74
+category#com.oculus.intent.category.VR
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:86:17-74
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml:86:27-71
+uses-sdk
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+MERGED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:5:5-44
+MERGED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:5:5-44
+MERGED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:7:5-9:41
+MERGED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:7:5-9:41
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:6:5-8:41
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:6:5-8:41
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:6:5-9:409
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:6:5-9:409
+MERGED from [com.yandex.div:div:28.1.0] /home/yoshi/.gradle/caches/transforms-3/955d6407b1146949faf5d1cf7b1aea68/transformed/jetified-div-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div:28.1.0] /home/yoshi/.gradle/caches/transforms-3/955d6407b1146949faf5d1cf7b1aea68/transformed/jetified-div-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:beacon:28.1.0] /home/yoshi/.gradle/caches/transforms-3/05bf48c9f48413c3cc5a6a063bffef9c/transformed/jetified-beacon-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:beacon:28.1.0] /home/yoshi/.gradle/caches/transforms-3/05bf48c9f48413c3cc5a6a063bffef9c/transformed/jetified-beacon-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-data:28.1.0] /home/yoshi/.gradle/caches/transforms-3/478a5d38a6256b5871973a87236ef32e/transformed/jetified-div-data-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-data:28.1.0] /home/yoshi/.gradle/caches/transforms-3/478a5d38a6256b5871973a87236ef32e/transformed/jetified-div-data-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-histogram:28.1.0] /home/yoshi/.gradle/caches/transforms-3/0a3b560260a8d8dd8471b622d9489f08/transformed/jetified-div-histogram-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-histogram:28.1.0] /home/yoshi/.gradle/caches/transforms-3/0a3b560260a8d8dd8471b622d9489f08/transformed/jetified-div-histogram-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-json:28.1.0] /home/yoshi/.gradle/caches/transforms-3/a2636e411b2c86367f8416803fbebbde/transformed/jetified-div-json-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-json:28.1.0] /home/yoshi/.gradle/caches/transforms-3/a2636e411b2c86367f8416803fbebbde/transformed/jetified-div-json-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-states:28.1.0] /home/yoshi/.gradle/caches/transforms-3/355defd0f7ff44793e855232014a4f77/transformed/jetified-div-states-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-states:28.1.0] /home/yoshi/.gradle/caches/transforms-3/355defd0f7ff44793e855232014a4f77/transformed/jetified-div-states-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-core:28.1.0] /home/yoshi/.gradle/caches/transforms-3/acb148d346996ffce344a9fc24f4ef38/transformed/jetified-div-core-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:div-core:28.1.0] /home/yoshi/.gradle/caches/transforms-3/acb148d346996ffce344a9fc24f4ef38/transformed/jetified-div-core-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:utils:28.1.0] /home/yoshi/.gradle/caches/transforms-3/8637aec49d41a1dfb1b6549b11ad73a8/transformed/jetified-utils-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:utils:28.1.0] /home/yoshi/.gradle/caches/transforms-3/8637aec49d41a1dfb1b6549b11ad73a8/transformed/jetified-utils-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:assertion:28.1.0] /home/yoshi/.gradle/caches/transforms-3/b85f719bd32be27017726f16dc7be960/transformed/jetified-assertion-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:assertion:28.1.0] /home/yoshi/.gradle/caches/transforms-3/b85f719bd32be27017726f16dc7be960/transformed/jetified-assertion-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:logging:28.1.0] /home/yoshi/.gradle/caches/transforms-3/9275dd40e4fa0671591d2edc15754a94/transformed/jetified-logging-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.div:logging:28.1.0] /home/yoshi/.gradle/caches/transforms-3/9275dd40e4fa0671591d2edc15754a94/transformed/jetified-logging-28.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:15:5-17:41
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:15:5-17:41
+MERGED from [io.appmetrica.analytics:analytics-identifiers:6.0.0] /home/yoshi/.gradle/caches/transforms-3/c6730ad0846a641bedb60e0b722b9ffa/transformed/jetified-analytics-identifiers-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-identifiers:6.0.0] /home/yoshi/.gradle/caches/transforms-3/c6730ad0846a641bedb60e0b722b9ffa/transformed/jetified-analytics-identifiers-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-location:6.0.0] /home/yoshi/.gradle/caches/transforms-3/b9691984ebb8f02108b4e80ba3a1421b/transformed/jetified-analytics-location-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-location:6.0.0] /home/yoshi/.gradle/caches/transforms-3/b9691984ebb8f02108b4e80ba3a1421b/transformed/jetified-analytics-location-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-remote-permissions:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2a981d691931c5aa8403c0091b27d23c/transformed/jetified-analytics-remote-permissions-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-remote-permissions:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2a981d691931c5aa8403c0091b27d23c/transformed/jetified-analytics-remote-permissions-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-appsetid:6.0.0] /home/yoshi/.gradle/caches/transforms-3/a273faf6fd5c2ddd40daabc1639ec9a8/transformed/jetified-analytics-appsetid-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-appsetid:6.0.0] /home/yoshi/.gradle/caches/transforms-3/a273faf6fd5c2ddd40daabc1639ec9a8/transformed/jetified-analytics-appsetid-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-v3:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2e06d2a60afcdb054b7290fd6b1d06a3/transformed/jetified-analytics-billing-v3-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-v3:6.0.0] /home/yoshi/.gradle/caches/transforms-3/2e06d2a60afcdb054b7290fd6b1d06a3/transformed/jetified-analytics-billing-v3-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-v4:6.0.0] /home/yoshi/.gradle/caches/transforms-3/fa350ef74c9a82e31b6fadc77ca28693/transformed/jetified-analytics-billing-v4-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-v4:6.0.0] /home/yoshi/.gradle/caches/transforms-3/fa350ef74c9a82e31b6fadc77ca28693/transformed/jetified-analytics-billing-v4-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-interface:6.0.0] /home/yoshi/.gradle/caches/transforms-3/5ab1bfdf524f941489e8666ec6c8deb8/transformed/jetified-analytics-billing-interface-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-billing-interface:6.0.0] /home/yoshi/.gradle/caches/transforms-3/5ab1bfdf524f941489e8666ec6c8deb8/transformed/jetified-analytics-billing-interface-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-modules-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/749daa2220bec986aff0dea78c871760/transformed/jetified-analytics-modules-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-modules-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/749daa2220bec986aff0dea78c871760/transformed/jetified-analytics-modules-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-ndkcrashes-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d097c9728f848876df3bb4269d460bf0/transformed/jetified-analytics-ndkcrashes-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-ndkcrashes-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d097c9728f848876df3bb4269d460bf0/transformed/jetified-analytics-ndkcrashes-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-network-tasks:6.0.0] /home/yoshi/.gradle/caches/transforms-3/94f10797e41997f39efd1e1ccdbccdb4/transformed/jetified-analytics-network-tasks-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-network-tasks:6.0.0] /home/yoshi/.gradle/caches/transforms-3/94f10797e41997f39efd1e1ccdbccdb4/transformed/jetified-analytics-network-tasks-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-network:6.0.0] /home/yoshi/.gradle/caches/transforms-3/9ccd36b84042ac92dd7629afc5c9efab/transformed/jetified-analytics-network-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-network:6.0.0] /home/yoshi/.gradle/caches/transforms-3/9ccd36b84042ac92dd7629afc5c9efab/transformed/jetified-analytics-network-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-core-utils:6.0.0] /home/yoshi/.gradle/caches/transforms-3/8651c1c8805750d20ef8341586b3e36f/transformed/jetified-analytics-core-utils-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-core-utils:6.0.0] /home/yoshi/.gradle/caches/transforms-3/8651c1c8805750d20ef8341586b3e36f/transformed/jetified-analytics-core-utils-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-location-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d310b8f3f2f35b12a94dc11d4cd07fc3/transformed/jetified-analytics-location-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-location-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/d310b8f3f2f35b12a94dc11d4cd07fc3/transformed/jetified-analytics-location-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-core-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/11dd4d204e0b707f9baf8f09252dd8f3/transformed/jetified-analytics-core-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-core-api:6.0.0] /home/yoshi/.gradle/caches/transforms-3/11dd4d204e0b707f9baf8f09252dd8f3/transformed/jetified-analytics-core-api-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-proto:6.0.0] /home/yoshi/.gradle/caches/transforms-3/3f307bbe94616d8be14810661ba0cf3f/transformed/jetified-analytics-proto-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-proto:6.0.0] /home/yoshi/.gradle/caches/transforms-3/3f307bbe94616d8be14810661ba0cf3f/transformed/jetified-analytics-proto-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.core:core-ktx:1.7.0] /home/yoshi/.gradle/caches/transforms-3/51ee3f47c4c8558fbf5123cee732f5a0/transformed/jetified-core-ktx-1.7.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.core:core-ktx:1.7.0] /home/yoshi/.gradle/caches/transforms-3/51ee3f47c4c8558fbf5123cee732f5a0/transformed/jetified-core-ktx-1.7.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.yandex.android:mobmetricalib-identifiers:5.0.0] /home/yoshi/.gradle/caches/transforms-3/5f79699e0dc059582ad5b375895de26b/transformed/jetified-mobmetricalib-identifiers-5.0.0/AndroidManifest.xml:14:5-16:41
+MERGED from [com.yandex.android:mobmetricalib-identifiers:5.0.0] /home/yoshi/.gradle/caches/transforms-3/5f79699e0dc059582ad5b375895de26b/transformed/jetified-mobmetricalib-identifiers-5.0.0/AndroidManifest.xml:14:5-16:41
+MERGED from [io.appmetrica.analytics:analytics-gpllibrary:6.0.0] /home/yoshi/.gradle/caches/transforms-3/056305ee03a6e4011544073f19174814/transformed/jetified-analytics-gpllibrary-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.appmetrica.analytics:analytics-gpllibrary:6.0.0] /home/yoshi/.gradle/caches/transforms-3/056305ee03a6e4011544073f19174814/transformed/jetified-analytics-gpllibrary-6.0.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/yoshi/.gradle/caches/transforms-3/66ed1c5daa407a8679e835e5d58c9c0d/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/yoshi/.gradle/caches/transforms-3/66ed1c5daa407a8679e835e5d58c9c0d/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/yoshi/.gradle/caches/transforms-3/8930697028e7c6c79c77ea250809b85e/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/yoshi/.gradle/caches/transforms-3/8930697028e7c6c79c77ea250809b85e/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-appset:16.0.2] /home/yoshi/.gradle/caches/transforms-3/a37134f39ce60dd7ada3696a1c6439bd/transformed/jetified-play-services-appset-16.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.2] /home/yoshi/.gradle/caches/transforms-3/a37134f39ce60dd7ada3696a1c6439bd/transformed/jetified-play-services-appset-16.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/yoshi/.gradle/caches/transforms-3/e06584ff244651b22026b4a31fb79395/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/yoshi/.gradle/caches/transforms-3/e06584ff244651b22026b4a31fb79395/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] /home/yoshi/.gradle/caches/transforms-3/189e80978ed2f28e12fcb892018fb934/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /home/yoshi/.gradle/caches/transforms-3/189e80978ed2f28e12fcb892018fb934/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.4] /home/yoshi/.gradle/caches/transforms-3/cfd0da5a4fab6a55def73d52f8447589/transformed/jetified-activity-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.2.4] /home/yoshi/.gradle/caches/transforms-3/cfd0da5a4fab6a55def73d52f8447589/transformed/jetified-activity-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/yoshi/.gradle/caches/transforms-3/60b70a67da3a50a8c8aaa4abfd2f41b4/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/yoshi/.gradle/caches/transforms-3/60b70a67da3a50a8c8aaa4abfd2f41b4/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/yoshi/.gradle/caches/transforms-3/eae47bfcf3b81fbbbfca8369bad2abdd/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/yoshi/.gradle/caches/transforms-3/eae47bfcf3b81fbbbfca8369bad2abdd/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.0] /home/yoshi/.gradle/caches/transforms-3/088013ec9830e067ca601e8ac2aa9a15/transformed/recyclerview-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.0] /home/yoshi/.gradle/caches/transforms-3/088013ec9830e067ca601e8ac2aa9a15/transformed/recyclerview-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/yoshi/.gradle/caches/transforms-3/e439fb5e9040ce0dfb8ae8b164b76547/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/yoshi/.gradle/caches/transforms-3/e439fb5e9040ce0dfb8ae8b164b76547/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/yoshi/.gradle/caches/transforms-3/028886d459c2d5fdc9d077d85ede832b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/yoshi/.gradle/caches/transforms-3/028886d459c2d5fdc9d077d85ede832b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /home/yoshi/.gradle/caches/transforms-3/04ff994ba852d9928948d6205e512f5d/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /home/yoshi/.gradle/caches/transforms-3/04ff994ba852d9928948d6205e512f5d/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/yoshi/.gradle/caches/transforms-3/2693daff2757643b09a80cc4ee1576f0/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/yoshi/.gradle/caches/transforms-3/2693daff2757643b09a80cc4ee1576f0/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/yoshi/.gradle/caches/transforms-3/1d593c6c90d1fc1d5ed94fab3f149f0a/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/yoshi/.gradle/caches/transforms-3/1d593c6c90d1fc1d5ed94fab3f149f0a/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/yoshi/.gradle/caches/transforms-3/26dbac6b12d5241661dd20dabb1933e8/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/yoshi/.gradle/caches/transforms-3/26dbac6b12d5241661dd20dabb1933e8/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.7.0] /home/yoshi/.gradle/caches/transforms-3/5bc700ba9090d50813e1063492c99fc8/transformed/core-1.7.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/yoshi/.gradle/caches/transforms-3/f1d6efc6dbc8e83709150048f6e70445/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/yoshi/.gradle/caches/transforms-3/f1d6efc6dbc8e83709150048f6e70445/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] /home/yoshi/.gradle/caches/transforms-3/a3b05d44a99564fd5866ee60d019a0f1/transformed/jetified-lifecycle-viewmodel-savedstate-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.1] /home/yoshi/.gradle/caches/transforms-3/a3b05d44a99564fd5866ee60d019a0f1/transformed/jetified-lifecycle-viewmodel-savedstate-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] /home/yoshi/.gradle/caches/transforms-3/3102a421f9f9c72d52e08f6fe09310fd/transformed/lifecycle-viewmodel-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.3.1] /home/yoshi/.gradle/caches/transforms-3/3102a421f9f9c72d52e08f6fe09310fd/transformed/lifecycle-viewmodel-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] /home/yoshi/.gradle/caches/transforms-3/94b972ed44b18279006052b701b4135c/transformed/jetified-savedstate-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.1.0] /home/yoshi/.gradle/caches/transforms-3/94b972ed44b18279006052b701b4135c/transformed/jetified-savedstate-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/yoshi/.gradle/caches/transforms-3/0ce7ec994a520619fa7bc00a51a36777/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/yoshi/.gradle/caches/transforms-3/0ce7ec994a520619fa7bc00a51a36777/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/yoshi/.gradle/caches/transforms-3/921e04c4226ef00fb1c75f66d7674afa/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/yoshi/.gradle/caches/transforms-3/921e04c4226ef00fb1c75f66d7674afa/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /home/yoshi/.gradle/caches/transforms-3/d035533dcf09a0e1e502761b67591ee4/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /home/yoshi/.gradle/caches/transforms-3/d035533dcf09a0e1e502761b67591ee4/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] /home/yoshi/.gradle/caches/transforms-3/2b996d28c48d5c1eb8d894bdf0acc1d7/transformed/lifecycle-livedata-core-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.3.1] /home/yoshi/.gradle/caches/transforms-3/2b996d28c48d5c1eb8d894bdf0acc1d7/transformed/lifecycle-livedata-core-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/yoshi/.gradle/caches/transforms-3/64013006b098a13d4a16ea3f501af751/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/yoshi/.gradle/caches/transforms-3/64013006b098a13d4a16ea3f501af751/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/yoshi/.gradle/caches/transforms-3/ad8f0a1c8bb9c45aea89d440d3879c61/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/yoshi/.gradle/caches/transforms-3/ad8f0a1c8bb9c45aea89d440d3879c61/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/yoshi/.gradle/caches/transforms-3/6fdc341013c85fc602c48b735dd4ca6a/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/yoshi/.gradle/caches/transforms-3/6fdc341013c85fc602c48b735dd4ca6a/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/yoshi/.gradle/caches/transforms-3/c2e7a6f7c18e58aee699d724727cbaf5/transformed/jetified-annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/yoshi/.gradle/caches/transforms-3/c2e7a6f7c18e58aee699d724727cbaf5/transformed/jetified-annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:5:5-7:41
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+	tools:overrideLibrary
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:9:9-406
+	android:targetSdkVersion
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/AndroidManifest.xml
+		INJECTED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml
+uses-feature#0x00030000
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:5-78
+	android:glEsVersion
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:19-51
+	android:required
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:10:52-75
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:11:5-79
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:12:5-79
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:12:5-79
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:12:5-79
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:12:5-79
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:21:5-79
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:21:5-79
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:11:22-76
+uses-permission#android.permission.INTERNET
+ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:12:5-67
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:11:5-67
+MERGED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:11:5-67
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:11:5-67
+MERGED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:11:5-67
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:20:5-67
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:20:5-67
+	android:name
+		ADDED from /home/yoshi/Документы/Godot/YandexAdsTestGodot3/android/build/src/release/AndroidManifest.xml:12:22-64
+meta-data#org.godotengine.plugin.v1.GodotAndroidYandexAds
+ADDED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:8:9-10:92
+	android:value
+		ADDED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:10:13-89
+	android:name
+		ADDED from [GodotAndroidYandexAds-release.aar] /home/yoshi/.gradle/caches/transforms-3/6b4619f818b364430a47ed16b160363b/transformed/jetified-GodotAndroidYandexAds-release/AndroidManifest.xml:9:13-75
+meta-data#org.godotengine.library.version
+ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:14:9-16:44
+	android:value
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:16:13-41
+	android:name
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:15:13-59
+service#org.godotengine.godot.GodotDownloaderService
+ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:18:9-80
+	android:name
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:18:18-77
+activity#org.godotengine.godot.utils.ProcessPhoenix
+ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:20:9-24:75
+	android:process
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:23:13-39
+	android:exported
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:22:13-37
+	android:theme
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:24:13-72
+	android:name
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:21:13-70
+provider#androidx.core.content.FileProvider
+ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:26:9-34:20
+	android:grantUriPermissions
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:30:13-47
+	android:authorities
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:28:13-64
+	android:exported
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:27:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:31:13-33:64
+	android:resource
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:33:17-61
+	android:name
+		ADDED from [godot-lib.release.aar] /home/yoshi/.gradle/caches/transforms-3/c204f6256ab1c893863f649b4d178444/transformed/jetified-godot-lib.release/AndroidManifest.xml:32:17-67
+service#io.appmetrica.analytics.internal.AppMetricaService
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:17:9-29:19
+	android:process
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:21:13-42
+	android:enabled
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:19:13-35
+	android:exported
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:20:13-37
+	android:name
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:18:13-78
+intent-filter#action:name:io.appmetrica.analytics.IAppMetricaService+category:name:android.intent.category.DEFAULT+data:scheme:appmetrica
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:22:13-28:29
+category#android.intent.category.DEFAULT
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:17-76
+	android:name
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:23:27-73
+action#io.appmetrica.analytics.IAppMetricaService
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:25:17-85
+	android:name
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:25:25-82
+data
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:17-53
+	android:scheme
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:27:23-50
+provider#io.appmetrica.analytics.internal.PreloadInfoContentProvider
+ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:32:9-38:54
+	android:process
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:37:13-42
+	android:enabled
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:35:13-35
+	android:authorities
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:34:13-81
+	android:exported
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:36:13-36
+	tools:ignore
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:38:13-51
+	android:name
+		ADDED from [io.appmetrica.analytics:analytics:6.0.0] /home/yoshi/.gradle/caches/transforms-3/09e0be5af1eb8a428c6a17cec3658e02/transformed/jetified-analytics-6.0.0/AndroidManifest.xml:33:13-87
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:13:5-79
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:23:5-79
+MERGED from [io.appmetrica.analytics:analytics-identifiers:6.0.0] /home/yoshi/.gradle/caches/transforms-3/c6730ad0846a641bedb60e0b722b9ffa/transformed/jetified-analytics-identifiers-6.0.0/AndroidManifest.xml:10:5-79
+MERGED from [io.appmetrica.analytics:analytics-identifiers:6.0.0] /home/yoshi/.gradle/caches/transforms-3/c6730ad0846a641bedb60e0b722b9ffa/transformed/jetified-analytics-identifiers-6.0.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.1] /home/yoshi/.gradle/caches/transforms-3/9a15c942b8412fce5c412b67ff06c527/transformed/jetified-play-services-ads-identifier-18.0.1/AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:13:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:14:5-76
+	android:name
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:14:22-73
+activity#com.yandex.mobile.ads.common.AdActivity
+ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:17:9-20:73
+	android:configChanges
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:19:13-122
+	android:theme
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:20:13-70
+	android:name
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:18:13-67
+provider#com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider
+ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:22:9-25:40
+	android:authorities
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:24:13-79
+	android:exported
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [com.yandex.android:mobileads:6.1.0] /home/yoshi/.gradle/caches/transforms-3/44c6f887f087f568e8582670958b681c/transformed/jetified-mobileads-6.1.0/AndroidManifest.xml:23:13-94
+service#com.yandex.metrica.MetricaService
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:28:9-44:19
+	android:process
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:32:13-39
+	android:enabled
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:30:13-35
+	android:exported
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:29:13-61
+intent-filter#action:name:com.yandex.metrica.IMetricaService+category:name:android.intent.category.DEFAULT+data:scheme:metrica
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:33:13-39:29
+action#com.yandex.metrica.IMetricaService
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:36:17-77
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:36:25-74
+meta-data#metrica:api:level
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:41:13-43:39
+	android:value
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:43:17-36
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:42:17-49
+service#com.yandex.metrica.ConfigurationService
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:45:9-59:19
+	android:process
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:49:13-39
+	android:enabled
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:47:13-35
+	android:exported
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:48:13-37
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:46:13-67
+meta-data#metrica:configuration:api:level
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:50:13-52:37
+	android:value
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:52:17-34
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:51:17-63
+intent-filter#action:name:com.yandex.metrica.configuration.ACTION_INIT
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:54:13-58:29
+action#com.yandex.metrica.configuration.ACTION_INIT
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:57:17-87
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:57:25-84
+service#com.yandex.metrica.ConfigurationJobService
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:60:9-66:19
+	android:process
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:65:13-39
+	android:enabled
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:62:13-35
+	android:exported
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:63:13-37
+	android:permission
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:64:13-69
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:61:13-70
+provider#com.yandex.metrica.PreloadInfoContentProvider
+ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:69:9-75:54
+	android:process
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:74:13-39
+	android:enabled
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:72:13-35
+	android:authorities
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:71:13-81
+	android:exported
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:73:13-36
+	tools:ignore
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:75:13-51
+	android:name
+		ADDED from [com.yandex.android:mobmetricalib:5.0.0] /home/yoshi/.gradle/caches/transforms-3/6f51f246ac27ccc1d7ee52032ae6f1e9/transformed/jetified-mobmetricalib-5.0.0/AndroidManifest.xml:70:13-73
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/yoshi/.gradle/caches/transforms-3/8284d2e3ec0a5f773fa207c648985d7c/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/yoshi/.gradle/caches/transforms-3/4b1271ea82deb3a856a6d71030563e6d/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:9:5-110
+	android:name
+		ADDED from [com.android.installreferrer:installreferrer:2.2] /home/yoshi/.gradle/caches/transforms-3/3f2156f49fc130f3486b4d0f1a9425e5/transformed/jetified-installreferrer-2.2/AndroidManifest.xml:9:22-107

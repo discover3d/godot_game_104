@@ -1,0 +1,1480 @@
+# List of SDK dependencies of this app, this information is also included in an encrypted form in the APK.
+# For more information visit: https://d.android.com/r/tools/dependency-metadata
+
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-stdlib"
+    version: "1.7.10"
+  }
+  digests {
+    sha256: "\347q\376t%\n\224>\217cFq2\001\377\035\214\271\\:]\032\221\242+e\251\340Oj\211\001"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-stdlib-common"
+    version: "1.7.10"
+  }
+  digests {
+    sha256: "\031\361\002\357\351b\237\216\253\3068S\255\025\3053\344|G\371\037\312\t(\\[\336\206\345\237\221\324"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains"
+    artifactId: "annotations"
+    version: "13.0"
+  }
+  digests {
+    sha256: "\254\342\241\r\310\342\325\3754\222^\312\300>I\210\262\300\370Qe\f\224\270\316\364\233\241\275\021\024x"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.fragment"
+    artifactId: "fragment"
+    version: "1.3.6"
+  }
+  digests {
+    sha256: "\022\360\203\033O\b\t-]\332\',\031#\301\032\002/\362\f\357\376\323\350\001u\036!\273\215\034\036"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.annotation"
+    artifactId: "annotation"
+    version: "1.2.0"
+  }
+  digests {
+    sha256: "\220)&+\335\316\021nm\002\276I\236J\375\272!\362L#\220\207\267k;W\327\351\213I\n6"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.core"
+    artifactId: "core"
+    version: "1.7.0"
+  }
+  digests {
+    sha256: "\252\366sB&\377\371#xO\222\366]x\242\230M\277\027SA8\205\\\\\342\003\217\030en\v"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.annotation"
+    artifactId: "annotation-experimental"
+    version: "1.1.0"
+  }
+  digests {
+    sha256: "\001W\336a\242\006@G\211j\005\200\200\363\375g\272W\255\232\224\205{?z66`$>?\220"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-runtime"
+    version: "2.3.1"
+  }
+  digests {
+    sha256: "\335)OJh\234q\377\207\177\324\037;g\243\246/w`\324L\344 \346\023\017\037\303V\235\217\000"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.arch.core"
+    artifactId: "core-runtime"
+    version: "2.1.0"
+  }
+  digests {
+    sha256: "\335wa[\323\335\'Z\373\021\266-\362[\256F\261\vJ\021|\323yC\257E\275\313\370uXR"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.arch.core"
+    artifactId: "core-common"
+    version: "2.1.0"
+  }
+  digests {
+    sha256: "\376\0227\277\002\235\006>\177)\3769\256\257s\357t\310\260\243e\204\206\374)\323\305C&e8\211"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-common"
+    version: "2.3.1"
+  }
+  digests {
+    sha256: "\025\204\217\265m\263/L|\334r\263$\0001\203\325*H\204\326\277\t\276p\212\307\365\207\3219\265"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.versionedparcelable"
+    artifactId: "versionedparcelable"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "W\350\3312`\321\215[\220\a\311\356\323\306J\321Y\336\220\310`\236\277\307J4|\275QE5\244"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.collection"
+    artifactId: "collection"
+    version: "1.1.0"
+  }
+  digests {
+    sha256: "c*\016T\aF\035\347t@\223R\224\016)*)\0207rB\a\247\207\202\fw\332\367\323;r"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.concurrent"
+    artifactId: "concurrent-futures"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "U\225\244\016\'\212{9\372x\240\224\220\343\327\363\372\251\\{\001DqH\2758\265\255\340`\\5"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.guava"
+    artifactId: "listenablefuture"
+    version: "1.0"
+  }
+  digests {
+    sha256: "\344\255v\a\345\300G|o\211\016\362jI\313\215\033\264\337\373e\v\253E\002\257\356ddN0i"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.viewpager"
+    artifactId: "viewpager"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\024z\364\341J\031\204\001\r\217\025^^\031\327\201\360<\035p\337\355\002\250\340\321\204(\270\374\206\202"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.customview"
+    artifactId: "customview"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: " \345\270\366Rj4YZ`OVq\215\250\021g\300\264\nz\224\245}\2525Vc\362YM\362"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.loader"
+    artifactId: "loader"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\021\3675\313;U\304X\324p\276\331\342RT7[Q\213K\033\255i&x:p&\333\017P%"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-livedata"
+    version: "2.0.0"
+  }
+  digests {
+    sha256: "\310&\t\316\330\304\230\360\247\001\243\017\266w\033\267H\b`\332\356\204\330.\n\201\356\206\355\367\2729"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-livedata-core"
+    version: "2.3.1"
+  }
+  digests {
+    sha256: "\345]8\303rF\017\n\003\231}\334\225\fg\"u\0214\017\327O\2064\331\235)e<\330\032\261"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-viewmodel"
+    version: "2.3.1"
+  }
+  digests {
+    sha256: "\266\333L\'J\022\377\205\244t~\036fi\307\351\212\357\242W\032\316\235\037\032o\246\276A|\3508"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.activity"
+    artifactId: "activity"
+    version: "1.2.4"
+  }
+  digests {
+    sha256: "\256\216\234}\345~8}*\331\016s\363\245\245\337\325\002\275O\003L\035\314\375\263Pm\035-\370\032"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.savedstate"
+    artifactId: "savedstate"
+    version: "1.1.0"
+  }
+  digests {
+    sha256: "\326\v\276D\302\300\200\203\241|]\306x\246\326\264\320\242\326d\205\200\026\253\\\004\234\276\251\nc\267"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.lifecycle"
+    artifactId: "lifecycle-viewmodel-savedstate"
+    version: "2.3.1"
+  }
+  digests {
+    sha256: "\227\023z\212\366\243\027v\241NHf\253\200\214|\ny\033HK\333\307\210\273\330>f@ud\300"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.tracing"
+    artifactId: "tracing"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\a\270\266\023\226e\270\204\241b\354\317\227\211\034\245\017\177V\203\0223\277%\026\212\340O{V\206\022"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.android"
+    artifactId: "mobileads"
+    version: "6.1.0"
+  }
+  digests {
+    sha256: "\352\364\027\253[\260\352$\246AH\261\267\310+K&\304\016\306h@\240-\322=\302\022\240\205\035\002"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-stdlib-jdk8"
+    version: "1.7.10"
+  }
+  digests {
+    sha256: "\212\257\335`\311OEL\222\345\006m&j^\325>\314c\307\217b;?\331\333V\376\244\003(s"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-stdlib-jdk7"
+    version: "1.7.10"
+  }
+  digests {
+    sha256: "T\366\023Q\261\223j\330\217NS\005\237\347\201\347#\352\345\035x\355\236t\"\330\264\003WN\306\202"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.squareup.okio"
+    artifactId: "okio"
+    version: "2.8.0"
+  }
+  digests {
+    sha256: "D\226\260ns\230/\315\330\2459?F\345\337,\342\372De\337X\225EL\254h\243/\t\273\310"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\347h!\235\367\f\023\213b\304\215\2018\303\376\307`\260`\017\307\243\212Z\336\273\337\262\f\321Z\314"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "beacon"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "uc\243\350\034i4\t\201\326d\300\263<1\331\326\235\'A-\000\302\017G\006\366\022{\001Y\350"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "assertion"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\022\002)\323\264\246\314E\314CNb\"I\356\227\236\215\333n\304\363\250\341\365\000\254\346\241B\253\'"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-core"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "Bh\215/\347!\262\333*\247U\024\020\f\036a\366\357bU\t\247\254z,\336\224\222\307\366L\377"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "logging"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\322\353\017\320\224\342\337\317s\211c\360\000\324\037,\272\2765:g\253\231}}\247\331\022{-\305\210"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "utils"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\241t\024\225.\203\277e\2371\277\001W\311la\260]\266\310W\336\031\260O(Q&r%M\227"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "javax.inject"
+    artifactId: "javax.inject"
+    version: "1"
+  }
+  digests {
+    sha256: "\221\307pD\245\fH\0266\303-\221o\330\234\221\030\247!\2259\004R\310\020e\b\017\225}\347\377"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.appcompat"
+    artifactId: "appcompat"
+    version: "1.2.0"
+  }
+  digests {
+    sha256: "=!1\245Za\247w2.!&\340\001\200\021\357\2463\236S\264AS\353e\033\026\002\f\312p"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.cursoradapter"
+    artifactId: "cursoradapter"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\250\034\217\347\210\025\372G\337[t\235\353Rrz\321\037\223\227\332X\261`\027\364\353,\021\342\205d"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.appcompat"
+    artifactId: "appcompat-resources"
+    version: "1.2.0"
+  }
+  digests {
+    sha256: "\304p)|\003\377=\341\303\321]\254\360\276\f\256c\253\301\vR\360!\335\a\256(\332\243\020\017\345"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.vectordrawable"
+    artifactId: "vectordrawable"
+    version: "1.1.0"
+  }
+  digests {
+    sha256: "F\375c:\300\033I\267\374\253\302c\277\t\214Z\213\236\232iwM#N\334\312\004\373\002\337\216&"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.vectordrawable"
+    artifactId: "vectordrawable-animated"
+    version: "1.1.0"
+  }
+  digests {
+    sha256: "v\332,P#q\331\303\200T\337^+$\215\000\332\207\200\236\320X\3636>\256\207\316^$\003\370"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.interpolator"
+    artifactId: "interpolator"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "3\03115\246O\342\037\242\303^\354f\210\361\247nQ&\006\300\374\203\334\033h\2367\255\327s*"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.drawerlayout"
+    artifactId: "drawerlayout"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\224\002D,\334ZC\317b\373\024\370\317\230\3063B\324\331\331\270\005\310\003<l\367\350\002t\232\301"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-data"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "+\321iqO\244O\213X\023\n@\030\025\030P\224\020\311RqrX\317\363\223\272\253\327<o\032"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-evaluable"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\255\360\331.\262X\025\360\336\344M\333.$\2711%\b\257\272\365(\260\242\273\202?e$t\341\273"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-json"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\0311\247\247H\301\201 =\n\256\265Ys\2241\214tgb#p7\001\030\266nI}\204d\n"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-histogram"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\344\304\033\335s\2334PM\\\237.\006\215\236=\247\033/\214\363x\305j\361n\243\2604\301:\001"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.dagger"
+    artifactId: "dagger"
+    version: "2.38"
+  }
+  digests {
+    sha256: "\360\002\267\361H\016\005\215j\365\206\005\b\217\005\305\nE\260\214\317\222\205\225\226l<\031\303\024\ts"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.core"
+    artifactId: "core-ktx"
+    version: "1.7.0"
+  }
+  digests {
+    sha256: "\rM\000}\310\022w\315\005P*%\226\004N\322\314U\344\025\001\335\036\177h\201 \006@\334\022\300"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.div"
+    artifactId: "div-states"
+    version: "28.1.0"
+  }
+  digests {
+    sha256: "\313\275JC\aq\360\265\324\232s\bk\317\b\251\360\345Q\247\240\177\343\217\364E\224UhA\0343"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.recyclerview"
+    artifactId: "recyclerview"
+    version: "1.2.0"
+  }
+  digests {
+    sha256: "\366\214C-\271\230\357\254\220\271\347\364\034\025\020\360\227\270\" ve$\324]\004\371\266LnM\207"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.transition"
+    artifactId: "transition"
+    version: "1.2.0"
+  }
+  digests {
+    sha256: "\241\340Y\263\274\vC\245\215\354\016\376\315\312\250\234\202\322\274\245R\352[\254\366elF\350S\025~"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.viewpager2"
+    artifactId: "viewpager2"
+    version: "1.0.0"
+  }
+  digests {
+    sha256: "\351\\\0001\324\314$|\324\201\226\306(~X\322\316\345M\234y\270Z\376\247\311\t 3\002u\257"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.android"
+    artifactId: "mobmetricalib"
+    version: "5.0.0"
+  }
+  digests {
+    sha256: "(\234\002\305\212\237\367\357PE\307\2250u\275\204\026*D\277\353[\235\232\210e\262\241\242|C&"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.android.gms"
+    artifactId: "play-services-appset"
+    version: "16.0.2"
+  }
+  digests {
+    sha256: "t\330\030I\254\311\353N\202\323\314\224-\245Z\330S|\373s7R6\355i\260v\331\327\255\206\031"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.android.gms"
+    artifactId: "play-services-base"
+    version: "18.0.1"
+  }
+  digests {
+    sha256: "(\226\327oC+\345!g)[\271\316E\255\342\\1\n\357\374\004\322\214\370\333j\025\206\216\203\336"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.android.gms"
+    artifactId: "play-services-basement"
+    version: "18.0.0"
+  }
+  digests {
+    sha256: "U\301wtg\220\032-9\2372R8LIv(J\243_\335\375Y\225Fm\276\254\264\237\235\326"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.android.gms"
+    artifactId: "play-services-tasks"
+    version: "18.0.1"
+  }
+  digests {
+    sha256: "\361\006\333H\306\314\372\216\023\025\247\255\304J\354\320/\3675^\263\372}\315\313\250\302\203\250\353\026\201"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.android.installreferrer"
+    artifactId: "installreferrer"
+    version: "2.2"
+  }
+  digests {
+    sha256: "q\022\345\222\304)\224\227\207\301h\305\254br\021D\247;d\220PhEW\375\275\272]\323\266j"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "com.yandex.android"
+    artifactId: "mobmetricalib-identifiers"
+    version: "5.0.0"
+  }
+  digests {
+    sha256: "\021V\2653)H\343\2441\211\257W1\204\033\235]\322\213\203\335\211\270\034\243\'-j\257s\351\346"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "com.google.android.gms"
+    artifactId: "play-services-ads-identifier"
+    version: "18.0.1"
+  }
+  digests {
+    sha256: "\251\200\207\313o(\256\351:\t\3527\377?\343\231\b\234\312\240Z\367\204\341\270\375\313\016\037\254\245\256"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\220>\271\364\3322\247\254)\326O\267>\257\250\371\250\247M\0053UD\345;rV\032\016\330\t "
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-identifiers"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\211\335N\350,\261\364\307\"xs8\365c\352\335p\032\314\004\250\2210u^\222kI\311\357\225\355"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-core-api"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\327\243_\3305\r\202\264\341\"\327F-3\347\322\222\307\022\306\202\365H\265-\362\312;\016\200Vu"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-proto"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\213r%fb\aC\374\270\301;M\304N\336\214\004\341N\250\025\271M1\372\037_C\026\341na"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-core-utils"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\036f\200\222\267\307\377\3357\016L\373\226\2438<\277K\232\033+\301\263/y.\037\227\303S0H"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-location-api"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\250)$\365\032\000j\361\033\\R\272\244\324\276\352\204~G\255`2\023v\035\313\373m\212\262\323\302"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-location"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "s\245|Z\033\307\242\261?yC\004\353\021\312\215\343T33}\254,\001\025Qe\264\333\361\301\364"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-gpllibrary"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "z\267)\257z\202\222\324I0ito\374\202\307\3375\233o0\224\325\227\vTh\311}\026\202}"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-remote-permissions"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\345,\025\032\364(\023\206]J\v\030\233\207K7\250\345\nd\025\241\355=\375\341\231\025!\256\327v"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-modules-api"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\b}\000\t\021\271VDj\311e\361\245\231<;\022(\266\300^\251\035\201\320I\316A.\273Dr"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-appsetid"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\023\346\2019^\240}\273\306G3rR]\313\367+\3078\300`?B;l\026\326#\255\311\315\313"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-billing-interface"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "@\005\320\243\315:\357)\214C#a\031l\270\205\273\315\317\312\221\36748\237\247\2364r\304\270\v"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-billing-v3"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\212[\\$n\017\257 \272\005A\360}?\276Yw\366\v\316C\nWTk\364\267\363\324-t\272"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-billing-v4"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "{\224\224\206\032\346\004m\177\203\307sdk\335=\216\312\330\335\a{\247\274;kWp\231\2401\350"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-ndkcrashes-api"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\366\217fWz\273\337\262XI\310p\004\226l\207s\003\275\243\'(9\3025\004=\365\211W\315h"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-network-tasks"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\350=\307~*\206yCos\017\356n\311\355\3511\033Va\273\360V\325\216F\034\v\352\213Q\205"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "io.appmetrica.analytics"
+    artifactId: "analytics-network"
+    version: "6.0.0"
+  }
+  digests {
+    sha256: "\335\316$l\3718f{T^\252z7{ >\351\250\023b)\235\026\215\250^\023\373(\n\323\\"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  digests {
+    sha256: "\306\v\233<\243\244\354\255d\2379\005P&\363\356p\352\n\322\376\031I\345 \373^?\256\241?I"
+  }
+}
+library {
+  digests {
+    sha256: "\305\000\312=\374y\177\005J\251$\bsv\025\023Dw\316v\245\2324\334\323\217\317`L+:c"
+  }
+}
+library_dependencies {
+  library_dep_index: 1
+  library_dep_index: 2
+}
+library_dependencies {
+  library_index: 3
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 12
+  library_dep_index: 15
+  library_dep_index: 17
+  library_dep_index: 21
+  library_dep_index: 19
+  library_dep_index: 20
+  library_dep_index: 23
+  library_dep_index: 22
+  library_dep_index: 6
+}
+library_dependencies {
+  library_index: 5
+  library_dep_index: 4
+  library_dep_index: 6
+  library_dep_index: 7
+  library_dep_index: 11
+  library_dep_index: 12
+  library_dep_index: 13
+}
+library_dependencies {
+  library_index: 7
+  library_dep_index: 8
+  library_dep_index: 10
+  library_dep_index: 9
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 8
+  library_dep_index: 4
+  library_dep_index: 9
+}
+library_dependencies {
+  library_index: 9
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 10
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 11
+  library_dep_index: 4
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 12
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 13
+  library_dep_index: 14
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 15
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 16
+}
+library_dependencies {
+  library_index: 16
+  library_dep_index: 4
+  library_dep_index: 5
+}
+library_dependencies {
+  library_index: 17
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 18
+  library_dep_index: 20
+}
+library_dependencies {
+  library_index: 18
+  library_dep_index: 8
+  library_dep_index: 19
+  library_dep_index: 9
+}
+library_dependencies {
+  library_index: 19
+  library_dep_index: 9
+  library_dep_index: 8
+  library_dep_index: 10
+}
+library_dependencies {
+  library_index: 20
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 21
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 7
+  library_dep_index: 20
+  library_dep_index: 22
+  library_dep_index: 23
+  library_dep_index: 12
+  library_dep_index: 24
+}
+library_dependencies {
+  library_index: 22
+  library_dep_index: 4
+  library_dep_index: 9
+  library_dep_index: 10
+}
+library_dependencies {
+  library_index: 23
+  library_dep_index: 4
+  library_dep_index: 22
+  library_dep_index: 19
+  library_dep_index: 20
+}
+library_dependencies {
+  library_index: 24
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 25
+  library_dep_index: 26
+  library_dep_index: 4
+  library_dep_index: 28
+  library_dep_index: 29
+  library_dep_index: 52
+  library_dep_index: 53
+}
+library_dependencies {
+  library_index: 26
+  library_dep_index: 0
+  library_dep_index: 27
+}
+library_dependencies {
+  library_index: 27
+  library_dep_index: 0
+}
+library_dependencies {
+  library_index: 28
+  library_dep_index: 0
+  library_dep_index: 1
+}
+library_dependencies {
+  library_index: 29
+  library_dep_index: 30
+  library_dep_index: 32
+  library_dep_index: 43
+  library_dep_index: 44
+  library_dep_index: 46
+  library_dep_index: 45
+  library_dep_index: 49
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 33
+  library_dep_index: 34
+  library_dep_index: 47
+  library_dep_index: 36
+  library_dep_index: 48
+  library_dep_index: 5
+  library_dep_index: 50
+  library_dep_index: 51
+  library_dep_index: 52
+}
+library_dependencies {
+  library_index: 30
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 32
+  library_dep_index: 33
+  library_dep_index: 34
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 31
+  library_dep_index: 26
+  library_dep_index: 5
+}
+library_dependencies {
+  library_index: 32
+  library_dep_index: 26
+  library_dep_index: 5
+}
+library_dependencies {
+  library_index: 33
+  library_dep_index: 26
+  library_dep_index: 5
+}
+library_dependencies {
+  library_index: 34
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 35
+  library_dep_index: 4
+  library_dep_index: 12
+  library_dep_index: 5
+  library_dep_index: 36
+}
+library_dependencies {
+  library_index: 36
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 37
+  library_dep_index: 3
+  library_dep_index: 38
+  library_dep_index: 42
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 37
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 38
+  library_dep_index: 12
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 39
+  library_dep_index: 40
+}
+library_dependencies {
+  library_index: 39
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 40
+  library_dep_index: 39
+  library_dep_index: 41
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 41
+  library_dep_index: 4
+}
+library_dependencies {
+  library_index: 42
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 16
+}
+library_dependencies {
+  library_index: 43
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 32
+  library_dep_index: 44
+  library_dep_index: 45
+  library_dep_index: 34
+}
+library_dependencies {
+  library_index: 44
+  library_dep_index: 26
+  library_dep_index: 35
+}
+library_dependencies {
+  library_index: 45
+  library_dep_index: 5
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 32
+  library_dep_index: 44
+  library_dep_index: 33
+  library_dep_index: 34
+}
+library_dependencies {
+  library_index: 46
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 32
+  library_dep_index: 33
+  library_dep_index: 47
+  library_dep_index: 48
+}
+library_dependencies {
+  library_index: 47
+  library_dep_index: 35
+}
+library_dependencies {
+  library_index: 48
+  library_dep_index: 0
+  library_dep_index: 4
+  library_dep_index: 5
+}
+library_dependencies {
+  library_index: 49
+  library_dep_index: 26
+  library_dep_index: 31
+  library_dep_index: 32
+  library_dep_index: 34
+  library_dep_index: 36
+  library_dep_index: 48
+}
+library_dependencies {
+  library_index: 50
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 16
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 51
+  library_dep_index: 4
+  library_dep_index: 5
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 52
+  library_dep_index: 4
+  library_dep_index: 3
+  library_dep_index: 50
+  library_dep_index: 5
+  library_dep_index: 12
+}
+library_dependencies {
+  library_index: 53
+  library_dep_index: 54
+  library_dep_index: 58
+  library_dep_index: 59
+  library_dep_index: 0
+}
+library_dependencies {
+  library_index: 54
+  library_dep_index: 55
+  library_dep_index: 56
+  library_dep_index: 57
+}
+library_dependencies {
+  library_index: 55
+  library_dep_index: 12
+  library_dep_index: 5
+  library_dep_index: 3
+  library_dep_index: 56
+  library_dep_index: 57
+}
+library_dependencies {
+  library_index: 56
+  library_dep_index: 12
+  library_dep_index: 5
+  library_dep_index: 3
+}
+library_dependencies {
+  library_index: 57
+  library_dep_index: 56
+}
+library_dependencies {
+  library_index: 59
+  library_dep_index: 0
+  library_dep_index: 60
+}
+library_dependencies {
+  library_index: 60
+  library_dep_index: 56
+}
+library_dependencies {
+  library_index: 61
+  library_dep_index: 62
+  library_dep_index: 67
+  library_dep_index: 69
+  library_dep_index: 58
+  library_dep_index: 0
+  library_dep_index: 64
+  library_dep_index: 71
+  library_dep_index: 72
+  library_dep_index: 73
+  library_dep_index: 74
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 66
+  library_dep_index: 70
+  library_dep_index: 75
+  library_dep_index: 76
+}
+library_dependencies {
+  library_index: 62
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 60
+}
+library_dependencies {
+  library_index: 63
+  library_dep_index: 0
+  library_dep_index: 64
+}
+library_dependencies {
+  library_index: 64
+  library_dep_index: 0
+}
+library_dependencies {
+  library_index: 65
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 66
+}
+library_dependencies {
+  library_index: 66
+  library_dep_index: 0
+  library_dep_index: 63
+}
+library_dependencies {
+  library_index: 67
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 68
+  library_dep_index: 66
+}
+library_dependencies {
+  library_index: 68
+  library_dep_index: 0
+}
+library_dependencies {
+  library_index: 69
+  library_dep_index: 0
+  library_dep_index: 64
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 70
+}
+library_dependencies {
+  library_index: 70
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 66
+  library_dep_index: 64
+}
+library_dependencies {
+  library_index: 71
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 54
+}
+library_dependencies {
+  library_index: 72
+  library_dep_index: 0
+  library_dep_index: 65
+}
+library_dependencies {
+  library_index: 73
+  library_dep_index: 0
+  library_dep_index: 72
+  library_dep_index: 65
+}
+library_dependencies {
+  library_index: 74
+  library_dep_index: 0
+  library_dep_index: 65
+  library_dep_index: 72
+}
+library_dependencies {
+  library_index: 75
+  library_dep_index: 0
+  library_dep_index: 65
+}
+library_dependencies {
+  library_index: 76
+  library_dep_index: 0
+  library_dep_index: 63
+  library_dep_index: 65
+  library_dep_index: 77
+}
+library_dependencies {
+  library_index: 77
+  library_dep_index: 0
+  library_dep_index: 65
+}
+module_dependencies {
+  module_name: "base"
+  dependency_index: 0
+  dependency_index: 3
+  dependency_index: 25
+  dependency_index: 61
+  dependency_index: 78
+  dependency_index: 79
+}
+repositories {
+  maven_repo {
+    url: "https://dl.google.com/dl/android/maven2/"
+  }
+}
+repositories {
+  maven_repo {
+    url: "https://repo.maven.apache.org/maven2/"
+  }
+}

@@ -1,0 +1,9 @@
+[config]
+
+name="GodotAndroidYandexAds"
+binary_type="local"
+binary="GodotAndroidYandexAds-release.aar"
+
+[dependencies]
+
+remote=["com.yandex.android:mobileads:6.1.0", "io.appmetrica.analytics:analytics:6.0.0"]
